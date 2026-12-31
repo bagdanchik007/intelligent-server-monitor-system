@@ -1,0 +1,129 @@
+#==========================================
+#Python
+#==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+#Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+#Python Packaging
+.eggs/
+*.egg-info/
+dist/
+build/
+
+#==========================================
+#IDes and Editors
+#==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+#==========================================
+#Environment Variables and Secrets
+#==========================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+secrets/
+credentials/
+
+# ==========================================
+# Testing and Coverage
+# ==========================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# Type Checking and Linting
+# ==========================================
+
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+logs/
+log/
+
+# ==========================================
+# Database
+# ==========================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Machine Learning
+# ==========================================
+
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.h5
+*.model
+
+# ==========================================
+# Data and Datasets
+# ==========================================
+
+data/raw/*
+data/processed/*
+datasets/raw/*
+datasets/processed/*
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+
+# ==========================================
+# Frontend
+# ==========================================
+
+node_modules/
+dist/
+.vite/
+coverage/
+
+# ==========================================
+# Operating System
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary Files
+# ==========================================
+
+*.tmp
+*.bak
+*.old
